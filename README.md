@@ -14,7 +14,7 @@ The dataset was generated using a **nested-based crossed experimental design** c
 
 Organized under a **hierarchical (nested) experimental structure incorporating both fixed and random effects.**.
 
-The CCD includes **17 experimental runs**, which were evaluated under **12 noise scenarios**, with **12 replicate measurements per scenario**, resulting in:
+The CCD includes **17 experimental runs**, which were evaluated under **12 noise scenarios**, with **12 acquisitions per scenario**, resulting in:
 
 > **17 × 12 × 12 = 2,448 observation-level measurements**
 
